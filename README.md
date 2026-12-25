@@ -1,9 +1,11 @@
 DISCLOSURE
-I am not affiliated with Team Salvato or the MAS team. This is my first public real project so expect bugs or problems. Anyways I will try to be supportive of everything and will try to be active in the mods development.
+I am not affiliated with Team Salvato or the MAS team. This is my first public real project so expect bugs or problems. Anyway I will try to be supportive of everything and will try to be active in the mods development.
+YOU NEED WINDOWS! I haven't made any other installers yet so don't confused now, apologies but I'll maybe try to make one in the future.
 
 REQUIREMENTS:
 A copy of DDLC
 Within the DDLC folder the Monika After Story mod.
+Windows, I haven't made a Linux or Mac installer but if this gets enough attention I will.
 
 Instructions:
 Optional: Music of the game, I didn’t include any nor add an auto importer, but you can import mp3’s or wav’s.
