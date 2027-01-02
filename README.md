@@ -1,6 +1,6 @@
 DISCLOSURE
 I am not affiliated with Team Salvato or the MAS team. This is my first public real project so expect bugs or problems. Anyway I will try to be supportive of everything and will try to be active in the mods development.
-YOU NEED WINDOWS! I haven't made any other installers yet so don't confused now, apologies but I'll maybe try to make one in the future.
+YOU NEED WINDOWS! I haven't made any other installers yet so don't get confused just yet, apologies but I'll maybe try to make one in the future.
 
 REQUIREMENTS:
 A copy of DDLC
